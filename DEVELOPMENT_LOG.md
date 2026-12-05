@@ -21,3 +21,10 @@
 - scripts/core/save_manager.gd (autoload `Save`), scripts/core/settings_manager.gd (autoload `Settings`).
 - Tests: 15 passed. Logged errors/warnings in the run are expected (corrupt-file, future-version and unknown-key tests).
 - Vsync/window-mode are skipped under the headless display server. Verify them on Windows.
+
+### Milestone 1.3 — player, camera, interaction, sandbox
+- PlayerController (scenes/player/player.tscn): input gathered into plain vars so tests drive real physics.
+- Interactable/Interactor/LightSwitch; HUD; sandbox main scene (CSG room, crawlspace, jump box, light switch).
+- Tests: 28 passed. Mutation check: disabling sprint and the ceiling check made exactly the 2 matching tests fail.
+- Known noise: `Parameter "m" is null (mesh_get_surface_count)` under --headless. Reproduced in an empty project with only a BoxMesh, so it comes from Godot's dummy renderer, not project code.
+- Not verified here: actual rendering, mouse feel, gamepad on hardware. Needs a run on the user's PC (open in Godot 4.3, F5).

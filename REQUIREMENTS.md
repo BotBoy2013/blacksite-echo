@@ -12,14 +12,16 @@ Legend: [x] verified · [~] in progress · [ ] not started · [B] blocked
 - [x] Headless test runner (tools/run_tests.sh; exit code 1 on failure verified)
 - [x] Save framework: versioned JSON, atomic tmp+rename, 3 slots, corrupt/future-version safe, migration hook (6 tests)
 - [x] Settings framework: ConfigFile, validation/clamping, applies volume/fps/vsync/window/shadows, `changed` signal (5 tests)
-- [ ] First-person player controller + camera
-- [ ] Interaction system
+- [x] First-person player controller + camera: walk/sprint/crouch (ceiling-safe)/jump, accel, head bob, mouse+gamepad look, pitch clamp, invert-Y, live FOV, flashlight (11 physics tests)
+- [x] Interaction system: Interactable component + Interactor ray, prompt only when usable, one-shot, save_id, LightSwitch example
+- [x] Sandbox main scene + HUD (crosshair, prompt), runs 300 frames headless
+- [ ] Manual feel test on Windows/RTX 3060 (needs user's PC)
 
 ## Blocked
 - [B] Windows launch test and RTX 3060 performance measurement (needs user's PC)
 
 ## Not started
-- [~] Phase 1 Core foundation (player, interaction, input, save, settings, tests)
+- [~] Phase 1 Core foundation: all automated items done; awaiting manual playtest (player, interaction, input, save, settings, tests)
 - [ ] Phase 2 Blender pipeline · [ ] Phase 3 Warden · [ ] Phase 4 AI
 - [ ] Phase 5 Chapter 01 · [ ] Phase 6 Game systems · [ ] Phase 7 Other creatures
 - [ ] Phase 8 Chapters 02–05 · [ ] Phase 9 Polish · [ ] Phase 10 QA · [ ] Phase 11 Release
