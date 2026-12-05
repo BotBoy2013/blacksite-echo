@@ -16,3 +16,8 @@
 - project.godot: Godot 4.3, Forward+. Input map generated via ProjectSettings.save() (tools/build/gen_input_map.gd), device=-1 so any controller works.
 - tests/run_all.gd + tests/test_case.gd: no-addon runner, supports async tests, `--filter=`.
 - Tests: 4 passed. Verified that an intentionally failing test returns exit code 1.
+
+### Milestone 1.2 — save + settings
+- scripts/core/save_manager.gd (autoload `Save`), scripts/core/settings_manager.gd (autoload `Settings`).
+- Tests: 15 passed. Logged errors/warnings in the run are expected (corrupt-file, future-version and unknown-key tests).
+- Vsync/window-mode are skipped under the headless display server. Verify them on Windows.
