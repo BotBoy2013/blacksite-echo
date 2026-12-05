@@ -1,4 +1,6 @@
 #!/bin/bash
+# Reference copy of the cloud environment setup script.
+# The live copy is in the environment's settings; this file is not run automatically.
 set -e
 mkdir -p /opt/tools
 cd /opt/tools
