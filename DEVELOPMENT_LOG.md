@@ -11,3 +11,8 @@
 - Setup script worked: `godot --headless --version` → 4.3.stable.official.77dcf97d8; `blender -b --version` → Blender 4.2.3 LTS.
 - Repo now lives at /home/user/blacksite-echo (GitHub remote, push working).
 - Starting Phase 1.
+
+### Milestone 1.1 — project, input map, test runner
+- project.godot: Godot 4.3, Forward+. Input map generated via ProjectSettings.save() (tools/build/gen_input_map.gd), device=-1 so any controller works.
+- tests/run_all.gd + tests/test_case.gd: no-addon runner, supports async tests, `--filter=`.
+- Tests: 4 passed. Verified that an intentionally failing test returns exit code 1.
